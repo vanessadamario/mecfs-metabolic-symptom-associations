@@ -1,6 +1,6 @@
 # **Metabolic and Oxidative Stress Markers in ME/CFS: A Pilot Study**
 
-## Irina Rozenfeld, Sejal Jain, Violetta Renesca, Mathan Kannayan, Vanessa D'Amario, Ph.D.
+## Irina Rozenfeld, Sejal Jain, Violetta Renesca, Mathan Kannayan, Vanessa D'Amario
 
 [![Python 3.13.5](https://img.shields.io/badge/Python-3.13.5-blue.svg)](environment.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
