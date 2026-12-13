@@ -59,7 +59,6 @@ mecfs-metabolic-symptom-associations/
 ├── Univariate_Associations.ipynb        # OLS screening and IQR sensitivity analysis
 ├── JMP_LOO_All_Folds_Stable_Pairs.ipynb  # Summaries of saved JMP model sequences
 ├── environment.yml                     # Conda environment specification
-├── docs/images/                        # Summary figures copied from saved notebook outputs
 ├── LICENSE                             # MIT license for the code
 ├── data/                               # Required local study inputs; not included
 └── output/                             # Generated tables and figures; not included
