@@ -35,7 +35,7 @@ Patient-reported outcomes cover four questionnaire families:
 | Hospital Anxiety and Depression Scale (HAD) | Anxiety and depression |
 | Brief Pain Inventory (BPI) | Pain interference |
 
-These yield 18 scores. The manuscript excludes SF-36 Role-Physical because of near-zero variance, leaving 17 outcomes for its regression analyses. The notebooks load the study’s existing scores; they do not reconstruct all questionnaire scores from individual items. See [implementation notes](#implementation-notes) for differences between the manuscript analysis and current screening code.
+These yield 18 scores. The manuscript excludes SF-36 Role-Physical because of near-zero variance, leaving 17 outcomes for its regression analyses. 
 
 ## **Analysis Workflow**
 
@@ -49,7 +49,7 @@ flowchart LR
     F --> G[Python selection-stability summaries and figures]
 ```
 
-The Python notebooks cover preprocessing, univariate screening, and summarization of saved JMP fits. The JMP fitting step was performed outside these notebooks. Recreating those fits requires the original JMP analysis setup; the original workbook is the input for regenerating their summaries.
+The Python notebooks cover preprocessing, univariate screening, and summarization of saved JMP fits. The JMP fitting step was performed outside these notebooks. 
 
 ## **Repository Structure**
 
@@ -65,7 +65,7 @@ mecfs-metabolic-symptom-associations/
 └── output/                             # Generated tables and figures; not included
 ```
 
-The `data/` and `output/` directories are excluded from version control. The notebooks retain saved outputs that can be inspected without access to the private input files.
+The `data/` and `output/` directories are excluded from public release. The notebooks retain saved outputs that can be inspected without access to the private input files.
 
 
 ## Contact
